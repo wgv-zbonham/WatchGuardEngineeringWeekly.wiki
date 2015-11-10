@@ -13,6 +13,7 @@ This week we had the 2015 IACP in Chicago, IL.  Seems like everyone is producing
 ##Software##
 
 [Front End Developers Handbook](https://frontendmasters.gitbooks.io/front-end-handbook/content/index.html)
+>This is a guide that anyone could use to learn about the practice of front-end development. It broadly outlines and discusses the practice of front-end engineering: how to learn it and what tools are used when practicing it
 
 [C# 6.0 Features You Should Know](https://medium.com/@JoeIngeno/c-6-0-features-you-should-know-f8d9056f3330)
 
