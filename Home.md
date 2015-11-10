@@ -3,4 +3,4 @@ There is a lot of interesting things happening in our space, spanning across mul
 
 
 ##Issues##
-* November 7, 2015
+* [November 7, 2015](https://github.com/zbonham/WatchGuardEngineeringWeekly/wiki/November-7,-2015)
